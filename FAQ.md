@@ -21,8 +21,8 @@
 
     ![](https://github.com/pFindStudio/pLink2/blob/master/images/MSFileReader/5.png)
 
-6. After the installation of MS File Reader, you can use pLink 2 to read data from the raw file and check if the installation of MS File Reader succeed.  
-* If the installation **failed**, you can get some messages from pLink 2. Please see the example below.  
+6. After the installation of MS File Reader, you can use pLink 2 to read data from the raw file and check if the installation of MS File Reader succeeds.  
+* If the installation **fails**, you can get some messages from pLink 2. Please see the example below.  
 ```
 
 	  *********************************************
@@ -52,7 +52,7 @@ Dear User:
 [pParse] pParse has encountered a problem and will exit. Retry with correct parameters.
 Contact pparse@ict.ac.cn for help. 
 ```
-* If the installation **succeeded**, you can also get some messages from pLink 2. Please see the example below.  
+* If the installation **succeeds**, you can also get some messages from pLink 2. Please see the example below.  
 ```
 
 	  *********************************************
