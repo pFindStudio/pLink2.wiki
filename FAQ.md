@@ -22,7 +22,7 @@
     ![](https://github.com/pFindStudio/pLink2/blob/master/images/MSFileReader/5.png)
 
 6. After the installation of MS File Reader, you can use pLink 2 to read data from the raw file and check if the installation of MS File Reader succeed.  
-* If the installation **succeeded**, you can get some messages from pLink 2. Please see the example below.  
+* If the installation **failed**, you can get some messages from pLink 2. Please see the example below.  
 ```
 
 	  *********************************************
@@ -52,8 +52,9 @@ Dear User:
 [pParse] pParse has encountered a problem and will exit. Retry with correct parameters.
 Contact pparse@ict.ac.cn for help. 
 ```
-* If the installation **failed**, you can also get some messages from pLink 2. Please see the example below.  
+* If the installation **succeeded**, you can also get some messages from pLink 2. Please see the example below.  
 ```
+
 	  *********************************************
 	 /       pParse2.0 (x64) from pFind Studio     \
 	/        Email  :  pfind@ict.ac.cn              \
@@ -64,20 +65,28 @@ Contact pparse@ict.ac.cn for help.
 [pXtract] The software will expire in 01/01/2019
 [pXtract] Begin to extract C:\Data\BL21-osmoticI-LTG-1M.raw
 [pXtract] pXtract tries to use MSFileReader 
-[pXtract] <Exception>: MSFileReader should be 32/64 bit version corresponding to pFind.
+[pXtract] <Output files>: 100.00%
+[pXtract] Output Files Completed!
+[pXtract] == == == Time elapsed: 48.331s. == == ==
 [pParse] MS1list completes. 
 [pParse] Processing BL21-osmoticI-LTG-1M.MS1 
-[pParse] MS1 Or MS2 files not completely extracted! BL21-osmoticI-LTG-1M 
-[pParse] Calling pXtract to export MS1 and MS2 files... 
-[pXtract] The software will expire in 01/01/2019
-[pXtract] Begin to extract C:\Data\BL21-osmoticI-LTG-1M.raw
-[pXtract] pXtract tries to use MSFileReader 
-[pXtract] <Exception>: MSFileReader should be 32/64 bit version corresponding to pFind.
+[pParse] Loading MS1 and MS2 files... 
+[pParse] Loading MS1 Spectra Number: 6567 
+[pParse] Loading MS2 Spectra Number: 34350 
+[pParse] Writing MS1 to PF... 
 
-[pParse] 
-Dear User:
- pParse.exe failed to open C:\Data\BL21-osmoticI-LTG-1M.ms2, this file does not exist anymore!
- 
-[pParse] pParse has encountered a problem and will exit. Retry with correct parameters.
-Contact pparse@ict.ac.cn for help. 
+[pParse] <Exporting HCDFT>: 100%
+
+[pParse] Evaluting by the classifier... 
+[pParse] Filtering by the threshold... 
+
+[pParse] <Writing MGF>: 100%
+[pParse] Writing CSV... 
+[pParse] Releasing resources... 
+[pParse] Saving CSV to disk... 
+[pParse] Exported 80405 precursors. 
+[pParse] Found 0 duplicate scans. 
+[pParse]  == == == Time elapsed: 85 seconds. == == == =  
+[pLink] Welcome to use pLink v2.2.1650, it will be expired on 20190101
+[pLink] Search Engine initializing...
 ```
