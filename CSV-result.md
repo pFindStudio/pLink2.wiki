@@ -23,10 +23,17 @@ There are 21 columns in `uniprot-ecoli-20171023_2017.12.22.filtered_cross-linked
 7. `Linker`: the cross-linker name identified. For regular results, it is `null`.
 8. `Peptide_Mass`: the theoretical [MH+] of peptide.
 9. `Modifications`: the identified modifications on this peptide. For example, `Carbamidomethyl[C](6)` means Carbamidomethyl happens on 6th site, which is a Cysteine. If more than one modification, they are splitted by semicolon. `null` means no modifications.
-10. `Evalue`: the E-value of this peptide.
-11. `Score`: the SVM score of this peptide.
+10. `Evalue`: the E-value for the entire peptide(-pair), the smaller the more confident.
+11. `Score`: the SVM score of this peptide, the smaller the more confident. It is the prime measure for FDR estimation.
 12. `Precursor_Mass_Error(Da)`: precursor mass error in Da.
 13. `Precursor_Mass_Error(ppm)`: precursor mass error in ppm.
 14. `Proteins`: inferred proteins from this peptide. For example, `sp|P0A6Y8|DNAK_ECOLI (304)-sp|P0A6Y8|DNAK_ECOLI (299)/` means `sp|P0A6Y8|DNAK_ECOLI` cross-link with `sp|P0A6Y8|DNAK_ECOLI` in site `304` and `299` respectively. If more than one protein pair is inferred, they are splitted by slash.
 15. `Protein_Type`: the protein type of this identification. Whether it is a `Intra-protein` or `Inter-protein` cross-link. For mono-linked, loop-linked, and regular results, it is `None`.
 16. `FileID`: Which RAW file was this PSM identified from? Start from 1. The ID of one RAW file is decided by the order when added. The map of RAW file and FileID is shown in the parameter file.
+17. `LabelID`: the ID of labeling in quantitation. Start from 1. The map of labeling and LabelID is shown in the parameter file.
+18. `Alpha_Matched`: the number of matched fragment ion for alpha peptide.
+19. `Beta_Matched`: the number of matched fragment ion for beta peptide. Suppose `Alpha_Num` and `Beta_Num` mean the number of peaks matched to alpha peptide and beta peptide respectively. But some peaks may match both alpha and beta peptide, suppose there are `Share_Num` shared peaks. Then, the final `Alpha_Matched`=`Alpha_Num`-0.5*`Share_Num`, `Beta_Matched`=`Beta_Num`-0.5*`Share_Num`. As a result, 1.5 or 0.5 may appear.
+20. `Alpha_Evalue`: the E-value for alpha peptide only, the smaller the more confident.
+21. `Beta_Evalue`: the E-value for beta peptide only, the smaller the more confident.
+
+pLink2 won't calculate three E-values (`Evalue`, `Alpha_Evalue`, and `Beta_Evalue`) by default, in this case, all E-values will be 1. If the `Compute E-value` checkbox in Identification panel is selected, pLink2 will calculate three E-values only for PSMs that pass the FDR threshold. For E-value, the smaller the more confident, it is similar to the score in pLink1.
