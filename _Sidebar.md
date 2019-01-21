@@ -1,18 +1,18 @@
 ## Getting Started
-* [Hardware requirement]()
-* [Software requirement]()
-* [pLink2 activation]()
-* [Quick start]()
+* Hardware requirement
+* Software requirement
+* pLink2 activation
+* Quick start
 
 ## Result report
 * [General description](https://github.com/pFindStudio/pLink2/wiki/General-description-of-search-result)
-* [Web page result]()
+* Web page result
 * [CSV result](https://github.com/pFindStudio/pLink2/wiki/CSV-result)
-* [Parameter file]()
+* Parameter file
 
 ## Advancement
-* [Mass spectrum labeling]()
-* [Metadata configuration]()
+* Mass spectrum labeling
+* Metadata configuration
 
 ## Information
 * [User guide](http://pfind.ict.ac.cn/software/pLink/pLink2%20User%20Guide.pdf)
