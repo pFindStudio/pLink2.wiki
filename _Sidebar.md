@@ -5,7 +5,7 @@
 * [Quick start]()
 
 ## Result report
-* [General description]()
+* [General description](https://github.com/pFindStudio/pLink2/wiki/General-description-of-search-result)
 * [Web page result]()
 * [CSV result]()
 * [Parameter file]()
