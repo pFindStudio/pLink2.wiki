@@ -36,13 +36,13 @@ There are 21 columns in `uniprot-ecoli-20171023_2017.12.22.filtered_cross-linked
 20. `Alpha_Evalue`: the E-value for alpha peptide only, the smaller the more confident.
 21. `Beta_Evalue`: the E-value for beta peptide only, the smaller the more confident.
 
-pLink2 won't calculate three E-values (`Evalue`, `Alpha_Evalue`, and `Beta_Evalue`) by default, in this case, all E-values will be 1. If the `Compute E-value` checkbox in Identification panel is selected, pLink2 will calculate three E-values only for PSMs that pass the FDR threshold. For E-value, the smaller the more confident, it is similar to the score in pLink1 ([see Supplementary of pLink1 paper](http://www.nature.com/doifinder/10.1038/nmeth.2099)).
+pLink2 won't calculate three E-values (`Evalue`, `Alpha_Evalue`, and `Beta_Evalue`) by default, in this case, all E-values will be 1. If the `Compute E-value` checkbox in Identification panel is selected, pLink2 will calculate three E-values only for PSMs that pass the FDR threshold. For E-value, the smaller the more confident, it is similar to the score in pLink1.
 
 The columns in other 2 levels (peptides, sites) have the same meaning as in spectra level described above.
 
 As the unfiltered CSV contains unfiltered PSMs, it contains some additional columns:
 * `Peptide_Type`: the same as the `Peptide_Type` in spectra level described above, but with 0 for Regular/Common, 1 for Mono-Linked, 2 for Loop-Linked, and 3 for Cross-Linked.
-* `Refined_Score`: the refined score calculated by KSDP algorithm ([see Supplementary of pLink1 paper](http://www.nature.com/doifinder/10.1038/nmeth.2099)).
+* `Refined_Score`: the refined score calculated by KSDP algorithm.
 * `SVM_Score`: the same as the `Score` in spectra level described above.
 * `Target_Decoy`: the identification is target or decoy. 0 for Decoy-Decoy, 1 for Target-Decoy (or Decoy-Target), and 2 for Target-Target.
 * `Q-value`: the smoothed FDR value.
