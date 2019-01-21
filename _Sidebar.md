@@ -11,8 +11,8 @@
 * [Parameter file]()
 
 ## Advancement
-* [How to use pLabel]()
-* [How to use pConfig]()
+* [Use pLabel to label mass spectrum]()
+* [Use pConfig to configure metadata]()
 
 ## Information
 * [User guide](http://pfind.ict.ac.cn/software/pLink/pLink2%20User%20Guide.pdf)
