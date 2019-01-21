@@ -1,5 +1,4 @@
 ## Getting Started
-* [pLink2 introduction]()
 * [Hardware requirement]()
 * [Software requirement]()
 * [pLink2 activation]()
@@ -11,9 +10,9 @@
 * [CSV result]()
 * [Parameter file]()
 
-## [How to use pLabel]()
-
-## [How to use pConfig]()
+## Advance
+* [How to use pLabel]()
+* [How to use pConfig]()
 
 ## Information
 * [User guide](http://pfind.ict.ac.cn/software/pLink/pLink2%20User%20Guide.pdf)
