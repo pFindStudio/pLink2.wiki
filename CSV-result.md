@@ -44,4 +44,6 @@ As the unfiltered CSV contains unfiltered PSMs, it contains some additional colu
 * `Peptide_Type`: the same as the `Peptide_Type` in spectra level described above, but with 0 for Regular/Common, 1 for Mono-Linked, 2 for Loop-Linked, and 3 for Cross-Linked.
 * `Refined_Score`: the refined score calculated by KSDP algorithm ([see Supplementary of pLink1 paper](http://www.nature.com/doifinder/10.1038/nmeth.2099)).
 * `SVM_Score`: the same as the `Score` in spectra level described above.
-* `Target_Decoy`: the identification is target or decoy. 0 for 
+* `Target_Decoy`: the identification is target or decoy. 0 for Decoy-Decoy, 1 for Target-Decoy (or Decoy-Target), and 2 for Target-Target.
+* `Q-value`: the smoothed FDR value.
+* `Protein_Type`: the same as the `Protein_Type` in spectra level described above, but with 0 for Regular/Common, 1 for Intra-protein, and 2 for Inter-protein.
