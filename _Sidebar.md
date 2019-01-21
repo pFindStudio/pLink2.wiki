@@ -7,7 +7,7 @@
 ## Result report
 * [General description](https://github.com/pFindStudio/pLink2/wiki/General-description-of-search-result)
 * [Web page result]()
-* [CSV result]()
+* [CSV result](https://github.com/pFindStudio/pLink2/wiki/CSV-result)
 * [Parameter file]()
 
 ## Advancement
