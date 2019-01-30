@@ -40,6 +40,8 @@ pLink2 won't calculate three E-values (`Evalue`, `Alpha_Evalue`, and `Beta_Evalu
 
 The columns in other 2 levels (peptides, sites) have the same meaning as in spectra level described above.
 
+From the experience of pLink1, PSM with E-value less than 1E-2 or 1E-3 is good. pLink2 uses SVM scores to estimate FDR, as SVM scores are flexible for different datasets, so there is no such a threshold for SVM scores. The Spectrum_Number >=2 or 3 might be a good indicator for a confident cross-linked site. The Spectrum_Number of one cross-linked site means how many PSMs supports the cross-linked site. It can be found in the *.filtered_cross-linked_**sites**.csv file.
+
 As the unfiltered CSV contains unfiltered PSMs, it contains some additional columns:
 * `Peptide_Type`: the same as the `Peptide_Type` in spectra level described above, but with 0 for Regular/Common, 1 for Mono-Linked, 2 for Loop-Linked, and 3 for Cross-Linked.
 * `Refined_Score`: the refined score calculated by KSDP algorithm.
