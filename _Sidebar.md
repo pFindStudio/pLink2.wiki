@@ -11,8 +11,8 @@
 * Parameter file
 
 ## Advancement
-* Mass spectrum labeling
 * [Metadata configuration](https://github.com/pFindStudio/pLink2/wiki/Metadata-configuration)
+* Mass spectrum labeling
 
 ## Information
 * [User guide](http://pfind.ict.ac.cn/software/pLink/pLink2%20User%20Guide.pdf)
