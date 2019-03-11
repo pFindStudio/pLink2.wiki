@@ -12,7 +12,7 @@
 
 ## Advancement
 * Mass spectrum labeling
-* Metadata configuration
+* [Metadata configuration](https://github.com/pFindStudio/pLink2/wiki/Metadata-configuration)
 
 ## Information
 * [User guide](http://pfind.ict.ac.cn/software/pLink/pLink2%20User%20Guide.pdf)
