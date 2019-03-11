@@ -1,0 +1,1 @@
+* [Cross-linker configuration](https://github.com/pFindStudio/pLink2/issues/2#issuecomment-355014691)
